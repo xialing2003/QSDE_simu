@@ -1,0 +1,22 @@
+{
+    "region": {
+        "dx": 100,
+        "dy": 100,
+        "nx": 1200,
+        "my": 20,
+        "xper": 0,
+        "yper": 1,
+        "W": 15000,
+        "hh": 0,
+        "mu_d": 4000,
+        "mudomu": 0.1,
+        "sourcenum": 10
+    },
+    "elastic": {
+        "tau_p0": 0.3,
+        "V_pl": 1e-09,
+        "sigma_dist": 0.01,
+        "eps_D": 0.6,
+        "Vslip": 1e-06
+    }
+}
